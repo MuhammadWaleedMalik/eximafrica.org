@@ -108,17 +108,17 @@ const agoaResources = [
 // ============================================================================
 export default function AGOAPage() {
   const router = useRouter();
-  const [openFaqId, setOpenFaqId] = useState(null);
+  const [openFaqId, setOpenFaqId] = useState<number | null>(null);
 
-  const toggleFaq = (index) => {
+  const toggleFaq = (index: number) => {
     setOpenFaqId(openFaqId === index ? null : index);
   };
 
-  const handleClick = (link) => {
+  const handleClick = (link: string) => {
     router.push(link);
   };
 
-  const handleLinkClick = (link) => {
+  const handleLinkClick = (link: string) => {
     if (link === "ATP Homepage") router.push("/");
     else if (link === "Exporters and Suppliers") router.push("/suppliers");
     else if (link === "Importers & Buyers") router.push("/buyers");
@@ -302,7 +302,7 @@ export default function AGOAPage() {
               <h2 className="text-2xl font-bold mb-4">Talk To Us</h2>
               <p className="font-semibold">African Trade Platform</p>
               <p>Johannesburg Offices<br />5 Kelpie St, Glen Austin AH, Midrand, 1685<br />South Africa</p>
-              <p className="mt-4">Phone: +27 (0) 11 568 4423</p>
+              <p className="mt-4">Phone: 12345678</p>
             </div>
             <div className="text-right md:text-left">
               <p>&nbsp;</p>

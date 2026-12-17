@@ -1,5 +1,5 @@
 import PageHeader from "@/components/PageHeader";
-import { Settings, Tool, FileText } from "lucide-react";
+import { Settings, Toolbox as Tool, FileText } from "lucide-react";
 
 export default function AgoaToolsPage() {
   return (

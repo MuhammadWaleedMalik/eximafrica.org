@@ -10,7 +10,9 @@ import "react-toastify/dist/ReactToastify.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "EximAfrica Trade Platform | The HUB for African Trade",
+  icons: {"icon":"/eximafrica.ico"},
+
+  title: "eximafrica",
   description: "EximAfrica is the leading digital trade platform connecting African businesses to global markets, supporting importers, exporters, and logistics providers.",
 };
 

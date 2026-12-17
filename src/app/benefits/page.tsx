@@ -77,17 +77,17 @@ const importantLinks = [
 // ============================================================================
 export default function BenefitsPage() {
   const router = useRouter();
-  const [openFaqId, setOpenFaqId] = useState(null);
+  const [openFaqId, setOpenFaqId] = useState<number | null>(null);
 
-  const toggleFaq = (index) => {
+  const toggleFaq = (index: number) => {
     setOpenFaqId(openFaqId === index ? null : index);
   };
 
-  const handleImageClick = (link) => {
+  const handleImageClick = (link: string) => {
     router.push(link);
   };
 
-  const handleLinkClick = (link) => {
+  const handleLinkClick = (link: string) => {
     if (link === "ATP Homepage") router.push("/");
     else if (link === "Exporters and Suppliers") router.push("/suppliers");
     else if (link === "Importers & Buyers") router.push("/buyers");
@@ -222,8 +222,8 @@ export default function BenefitsPage() {
               <h2 className="text-2xl font-bold mb-4" style={{ color: PRIMARY_COLOR }}>Talk To Us</h2>
               <p className="font-semibold text-gray-800">African Trade Platform</p>
               <p className="text-gray-600">Johannesburg Offices<br />5 Kelpie St, Glen Austin AH, Midrand, 1685<br />South Africa</p>
-              <p className="text-gray-600 mt-4">📞 Phone: +27 (0) 11 568 4423</p>
-              <p className="text-gray-600">✉️ Email: info@africantradeplatform.com</p>
+              <p className="text-gray-600 mt-4">📞 Phone: 12345678</p>
+              <p className="text-gray-600">✉️ Email: eximafrica@info.com</p>
             </div>
           </div>
         </div>

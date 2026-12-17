@@ -14,7 +14,7 @@ const BG_LIGHT = "#f8f9fa";
 // ============================================================================
 // POPUP MODAL COMPONENT (for signup/demo)
 // ============================================================================
-function SignupModal({ isOpen, onClose }) {
+function SignupModal({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }) {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -26,11 +26,11 @@ function SignupModal({ isOpen, onClose }) {
 
   if (!isOpen) return null;
 
-  const handleChange = (e) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsSubmitting(true);
     await new Promise(resolve => setTimeout(resolve, 1500));
@@ -168,7 +168,7 @@ export default function HomePage() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const router = useRouter();
 
-  const handleImageClick = (link) => {
+  const handleImageClick = (link: string) => {
     if (link === "signup") {
       setIsModalOpen(true);
     } else {
@@ -216,11 +216,11 @@ export default function HomePage() {
               {/* Image */}
               <div className="w-full h-40 flex items-center justify-center mb-3">
                 <img
-                  src={product.image}
+                  src={product.img}
                   alt={product.name}
                   className="max-h-full object-contain"
                   onError={(e) => {
-                    e.target.src = "/images/fallback.png"; // make sure this exists in public folder
+                    e.currentTarget.src = "/images/fallback.png"; // make sure this exists in public folder
                   }}
                 />
               </div>

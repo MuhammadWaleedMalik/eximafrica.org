@@ -82,11 +82,11 @@ export default function ContactPage() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
 
-  const handleChange = (e) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsSubmitting(true);
     await new Promise(resolve => setTimeout(resolve, 1500));
@@ -100,7 +100,7 @@ export default function ContactPage() {
     setTimeout(() => setIsSuccess(false), 3000);
   };
 
-  const handleLinkClick = (link) => {
+  const handleLinkClick = (link: string) => {
     if (link === "ATP Homepage") router.push("/");
     else if (link === "Exporters and Suppliers") router.push("/suppliers");
     else if (link === "Importers & Buyers") router.push("/buyers");
@@ -113,7 +113,7 @@ export default function ContactPage() {
     else router.push(link);
   };
 
-  const handleHeroClick = (link) => {
+  const handleHeroClick = (link: string) => {
     router.push(link);
   };
 
@@ -282,7 +282,7 @@ export default function ContactPage() {
               {/* Phone Card */}
               <div className="bg-gray-50 p-6 rounded-xl mb-6">
                 <h2 className="text-xl font-bold mb-4" style={{ color: PRIMARY_COLOR }}>Phone</h2>
-                <p className="text-gray-700">+27 (0) 11 568 4423</p>
+                <p className="text-gray-700">12345678</p>
               </div>
 
               {/* Email Card */}
@@ -329,7 +329,7 @@ export default function ContactPage() {
               <h2 className="text-2xl font-bold mb-6" style={{ color: PRIMARY_COLOR }}>Talk To Us</h2>
               <p className="font-semibold text-gray-800">African Trade Platform</p>
               <p className="text-gray-600">Johannesburg Offices<br />5 Kelpie St, Glen Austin AH, Midrand, 1685<br />South Africa</p>
-              <p className="text-gray-600 mt-4">Phone: +27 (0) 11 568 4423</p>
+              <p className="text-gray-600 mt-4">Phone: 12345678</p>
             </div>
           </div>
         </div>

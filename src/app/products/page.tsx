@@ -24,7 +24,7 @@ const productImages = [
 export default function ProductsPage() {
   const router = useRouter();
 
-  const handleImageClick = (link) => {
+  const handleImageClick = (link: string) => {
     router.push(link);
   };
 
