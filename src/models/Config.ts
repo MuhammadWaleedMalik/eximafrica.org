@@ -7,11 +7,11 @@ const ConfigSchema = new mongoose.Schema({
   },
   contactEmail: {
     type: String,
-    default: 'contact@eximafrica.com',
+    default: 'contact@eximafrica.invalid',
   },
   contactPhone: {
     type: String,
-    default: '+1234567890',
+    default: '12345678',
   },
   address: {
     type: String,
