@@ -223,7 +223,7 @@ export default function BenefitsPage() {
               <p className="font-semibold text-gray-800">African Trade Platform</p>
               <p className="text-gray-600">Johannesburg Offices<br />5 Kelpie St, Glen Austin AH, Midrand, 1685<br />South Africa</p>
               <p className="text-gray-600 mt-4">📞 Phone: 12345678</p>
-              <p className="text-gray-600">✉️ Email: eximafrica@info.com</p>
+              <p className="text-gray-600">✉️ Email: contact@eximafrica.invalid</p>
             </div>
           </div>
         </div>

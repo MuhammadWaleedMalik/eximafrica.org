@@ -81,7 +81,7 @@ const Footer = () => {
                 Phone: <span className="text-red-700 font-bold">{config?.contactPhone || '12345678'}</span>
               </p>
               <p className="font-bold">
-                Email: <span className="text-red-700 font-bold">{config?.contactEmail || 'eximafrica@info.com'}</span>
+                Email: <span className="text-red-700 font-bold">{config?.contactEmail || 'contact@eximafrica.invalid'}</span>
               </p>
             </div>
           </div>
